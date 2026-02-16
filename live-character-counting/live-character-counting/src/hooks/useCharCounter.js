@@ -31,3 +31,4 @@ export default function useCharCounter(limit = 50) {
     handleChange,
   };
 }
+
